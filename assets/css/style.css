@@ -48,3 +48,13 @@ small,.muted{font-size:16px!important}
 :root{--bg:#fff;--panel:#fff;--panel2:#fff;--line:#000;--text:#000;--muted:#000;--accent:#0000cc;--cyan:#0000cc;--green:#0000cc;--amber:#0000cc}
 .box,.callout,.notice,.answer,.lesson,.unit,.panel,.card,.block-card,.lesson-card,.project,.exercise{background:#fff!important;color:#000!important;border:1px solid #000!important}
 td,th{border-color:#000!important}
+
+/* Verrouillage final de la palette sur toutes les pages HTML */
+*,*::before,*::after{border-color:#000!important;box-shadow:none!important}
+body *{background-color:transparent!important;color:#000!important}
+html,body{background-color:#fff!important;color:#000!important}
+h1,h2,h3,h4,h5,h6,.section-title,.section-head h2{color:#0000cc!important}
+a,a:visited,.text-link,.back{color:#0000cc!important}
+button,.btn,.btn-primary,.btn-ghost{background-color:#fff!important;color:#0000cc!important;border:1px solid #000!important}
+input,textarea,select{background-color:#fff!important;color:#000!important;border:1px solid #000!important}
+svg rect,svg path,svg line,svg polyline{vector-effect:non-scaling-stroke}
