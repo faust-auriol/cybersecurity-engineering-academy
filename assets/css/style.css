@@ -43,3 +43,8 @@ input,textarea,select,.field{background:#fff!important;color:#000!important;bord
 ::placeholder{color:#000!important;opacity:1}
 body,p,li,td,th,label{font-size:18px!important;line-height:1.75!important}
 small,.muted{font-size:16px!important}
+
+/* Finition palette : aucun bleu pâle/gris décoratif */
+:root{--bg:#fff;--panel:#fff;--panel2:#fff;--line:#000;--text:#000;--muted:#000;--accent:#0000cc;--cyan:#0000cc;--green:#0000cc;--amber:#0000cc}
+.box,.callout,.notice,.answer,.lesson,.unit,.panel,.card,.block-card,.lesson-card,.project,.exercise{background:#fff!important;color:#000!important;border:1px solid #000!important}
+td,th{border-color:#000!important}
