@@ -27,3 +27,19 @@ a,.back,.text-link,.lesson-card a{color:#0000cc!important}
 .field,input,textarea,select{background:#fff!important;color:#000!important;border:1px solid #0000cc!important;font-size:17px!important}
 th{color:#0000cc!important}
 ::placeholder{color:#000!important;opacity:1}
+
+/* Palette stricte et lisibilité globale : blanc, noir, bleu uniquement */
+:root{color-scheme:light!important}
+html,body{background:#fff!important;color:#000!important}
+body{font-size:18px!important;line-height:1.75!important}
+h1,h2,h3,h4,h5,h6,.title,.section-title,.section-head h2{color:#0000cc!important}
+p,li,td,th,label,summary,small,strong,span,b,em,div,section,article,aside,main,header,footer{color:#000!important}
+a,a:visited,.back,.text-link{color:#0000cc!important}
+*,*::before,*::after{box-shadow:none!important}
+.sidebar,.hero,.stat,.panel,.block-card,.lesson-card,.card,.unit,.lesson,.section,.answer,.callout,.notice,.empty,.diagram,pre,code,.pill,.tag,.btn,.brand,.nav-link,.brand-mark,.block-number,.eyebrow,.side-label,.day{background:#fff!important;color:#000!important;border-color:#000!important}
+h1,h2,h3,h4,h5,h6{color:#0000cc!important}
+button,.btn,.btn-primary,.btn-ghost{background:#fff!important;color:#0000cc!important;border:1px solid #000!important}
+input,textarea,select,.field{background:#fff!important;color:#000!important;border:1px solid #000!important}
+::placeholder{color:#000!important;opacity:1}
+body,p,li,td,th,label{font-size:18px!important;line-height:1.75!important}
+small,.muted{font-size:16px!important}
